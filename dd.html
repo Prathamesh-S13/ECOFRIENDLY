@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eco Friendly Products</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #111;
+      color: #0be11e;
+      line-height: 1.6;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      background-color: black;
+      padding: 20px;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: rgb(11, 237, 30);
+      font-size: 18px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: white;
+    }
+
+    h1, h2 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+
+    .section {
+      background: black;
+      border-radius: 15px;
+      padding: 30px;
+      max-width: 900px;
+      margin: 40px auto;
+      box-shadow: 0 4px 15px rgba(0, 255, 0, 0.2);
+      text-align: center;
+    }
+
+    .hero img {
+      width: 200px;
+      border-radius: 10px;
+      margin-top: 15px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    ul li {
+      padding: 8px;
+      color: #0be11e;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .feature-box {
+      background: #1a1a1a;
+      padding: 15px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0, 255, 0, 0.1);
+    }
+
+    .testimonial {
+      background: #1a1a1a;
+      padding: 15px;
+      margin: 10px;
+      border-radius: 10px;
+      font-style: italic;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border-radius: 8px;
+      border: none;
+      outline: none;
+    }
+  
+
+    button {
+      background: #0be11e;
+      color: black;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: white;
+      color: black;
+    }
+    html{
+        scroll-behavior: smooth;
+    }
+    @media (max-width: 700px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        padding: 12px;
+      }
+      nav a {
+        font-size: 22px;
+        margin: 8px 0;
+      }
+      .section {
+        padding: 16px;
+        margin: 18px 6px;
+        max-width: 98vw;
+      }
+      .hero img {
+        width: 90vw;
+        max-width: 300px;
+      }
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      h1 {
+        font-size: 28px;
+      }
+      h2 {
+        font-size: 22px;
+      }
+      input, textarea, button {
+        font-size: 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav>
+    <a href="">Home</a>
+    <a href="about">About</a>
+    <a href="features">Features</a>
+    <a href="testimonials">Testimonials</a>
+    <a href="contact">Contact</a>
+  </nav>
+
+  
+  <div class="section hero">
+    <h1>Welcome to Eco Friendly Products</h1>
+     <hr style="margin: 20px 0; border: 1px solid #0be11e;">
+    <p>Choose sustainable options for a better tomorrow </p>
+    <img src="earth.jpeg" alt="Eco Product">
+  </div>
+
+ 
+  <div class="section" id="about">
+    <h2>About Us</h2>
+     <hr style="margin: 20px 0; border: 1px solid #0be11e;">
+    <p>We promote eco-friendly lifestyle choices by offering products that are biodegradable, reusable, and safe for the environment.</p>
+  </div>
+
+
+  <div class="section" id="features">
+    <h2>Features</h2>
+    <hr style="margin: 20px 0; border: 1px solid #0be11e;">
+    <div class="features-grid">
+      <div class="feature-box"><a >100% </a> </div> 
+      <div class="feature-box"> Recyclable Packaging</div>
+      <div class="feature-box"> Biodegradable Products</div>
+
+      <div class="feature-box"> Energy Efficient Manufacturing</div>
+    </div>
+  </div>
+
+ 
+  <div class="section" id="testimonials">
+    <h2>Testimonials</h2>
+     <hr style="margin: 20px 0; border: 1px solid #0be11e;">
+
+    <div class="testimonial">“These eco-products changed my daily routine! Highly recommend.” – Priya</div>
+    <div class="testimonial">“Affordable, durable, and planet-friendly. Love it!” – Karthik</div>
+  </div>
+
+  
+  <div class="section" id="contact">
+    <h2>Contact Us</h2>
+     <hr style="margin: 20px 0; border: 1px solid #0be11e;">
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message"></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+</body>
+</html>
